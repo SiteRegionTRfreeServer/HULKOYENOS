@@ -1,8 +1,11 @@
 # HULKOYENOS
 
-**An experimental Hekate-based bootloader research project for Nintendo Switch 2.**
+**An experimental Hekate-based bootloader research project for Nintendo Switch 2 jailbreaked by HUKOYEN.**
 
 HULKOYENOS aims to develop a Switch 2-focused bootloader with a custom graphical interface, a clearly separated platform layer, and carefully documented hardware capabilities.
+
+> [!WARNING]
+> **HUKOYEN is not tested for now — not a usable Switch 2 kernel exploit for jailbreak for now.** **TESTING FOR HUKOYEN IS IN PROGRESS, FOR NOW WAIT FOR OFFICIAL RELEASE IN THE REPOSITORY**
 
 > [!WARNING]
 > **Experimental project — not a usable Switch 2 bootloader.** Nintendo Switch 2 compatibility has not been established. No release binary is provided or implied to boot on retail hardware. Do not flash experimental images, modify boot partitions, or use undocumented boot-chain procedures.
